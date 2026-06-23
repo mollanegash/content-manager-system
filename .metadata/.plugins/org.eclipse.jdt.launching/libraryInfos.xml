@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<libraryInfos>
+    <libraryInfo home="/Users/macbook/Library/Java/JavaVirtualMachines/openjdk-20.0.2/Contents/Home" version="20.0.2"/>
+    <libraryInfo home="/Users/macbook/Library/Java/JavaVirtualMachines/openjdk-24/Contents/Home" version="24"/>
+    <libraryInfo home="/Library/Java/JavaVirtualMachines/jdk-19.jdk/Contents/Home" version="19.0.1"/>
+    <libraryInfo home="/Users/macbook/Library/Java/JavaVirtualMachines/openjdk-25/Contents/Home" version="25"/>
+    <libraryInfo home="/Users/macbook/Library/Java/JavaVirtualMachines/corretto-20.0.2.1/Contents/Home" version="20.0.2.1"/>
+    <libraryInfo home="/Users/macbook/Library/Java/JavaVirtualMachines/corretto-1.8.0_382/Contents/Home" version="1.8.0_382">
+        <bootpath>
+            <entry path="/Users/macbook/Library/Java/JavaVirtualMachines/corretto-1.8.0_382/Contents/Home/jre/lib/resources.jar"/>
+            <entry path="/Users/macbook/Library/Java/JavaVirtualMachines/corretto-1.8.0_382/Contents/Home/jre/lib/rt.jar"/>
+            <entry path="/Users/macbook/Library/Java/JavaVirtualMachines/corretto-1.8.0_382/Contents/Home/jre/lib/sunrsasign.jar"/>
+            <entry path="/Users/macbook/Library/Java/JavaVirtualMachines/corretto-1.8.0_382/Contents/Home/jre/lib/jsse.jar"/>
+            <entry path="/Users/macbook/Library/Java/JavaVirtualMachines/corretto-1.8.0_382/Contents/Home/jre/lib/jce.jar"/>
+            <entry path="/Users/macbook/Library/Java/JavaVirtualMachines/corretto-1.8.0_382/Contents/Home/jre/lib/charsets.jar"/>
+            <entry path="/Users/macbook/Library/Java/JavaVirtualMachines/corretto-1.8.0_382/Contents/Home/jre/lib/jfr.jar"/>
+            <entry path="/Users/macbook/Library/Java/JavaVirtualMachines/corretto-1.8.0_382/Contents/Home/jre/classes"/>
+        </bootpath>
+        <extensionDirs>
+            <entry path="/Users/macbook/Library/Java/Extensions"/>
+            <entry path="/Users/macbook/Library/Java/JavaVirtualMachines/corretto-1.8.0_382/Contents/Home/jre/lib/ext"/>
+            <entry path="/Library/Java/Extensions"/>
+            <entry path="/Network/Library/Java/Extensions"/>
+            <entry path="/System/Library/Java/Extensions"/>
+            <entry path="/usr/lib/java"/>
+        </extensionDirs>
+        <endorsedDirs>
+            <entry path="/Users/macbook/Library/Java/JavaVirtualMachines/corretto-1.8.0_382/Contents/Home/jre/lib/endorsed"/>
+        </endorsedDirs>
+    </libraryInfo>
+    <libraryInfo home="/Users/macbook/Library/Java/JavaVirtualMachines/graalvm-jdk-21.0.7/Contents/Home" version="21.0.7"/>
+    <libraryInfo home="/Users/macbook/Library/Java/JavaVirtualMachines/graalvm-jdk-17.0.12/Contents/Home" version="17.0.12"/>
+    <libraryInfo home="/Users/macbook/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.macosx.x86_64_21.0.7.v20250502-0916/jre" version="21.0.7"/>
+    <libraryInfo home="/Users/macbook/Library/Java/JavaVirtualMachines/corretto-11.0.20.1/Contents/Home" version="11.0.20.1"/>
+    <libraryInfo home="/Users/macbook/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.macosx.x86_64_21.0.7.v20250502-0916" version="21.0.7">
+        <bootpath>
+            <entry path="null"/>
+        </bootpath>
+        <extensionDirs>
+            <entry path="null"/>
+        </extensionDirs>
+        <endorsedDirs>
+            <entry path="null"/>
+        </endorsedDirs>
+    </libraryInfo>
+    <libraryInfo home="/Users/macbook/Library/Java/JavaVirtualMachines/azul-15.0.10/Contents/Home" version="15.0.10"/>
+    <libraryInfo home="/Users/macbook/Library/Java/JavaVirtualMachines/ms-17.0.18/Contents/Home" version="17.0.18"/>
+    <libraryInfo home="/Users/macbook/Library/Java/JavaVirtualMachines/corretto-19.0.2/Contents/Home" version="19.0.2"/>
+    <libraryInfo home="/Users/macbook/Library/Java/JavaVirtualMachines/openjdk-22.0.2/Contents/Home" version="22.0.2"/>
+</libraryInfos>
